@@ -1,0 +1,44 @@
+@use 'shared' as *;
+p, ul, ol, span, a {
+    font-family: $font-texte;
+    color: $noir;
+}
+
+p{
+    line-height: line-height(relaxed);
+}
+p.baseline {
+    font-size: 1.6rem;
+    color: #fff
+}
+
+figcaption {
+    font-family: $font-texte;
+    color: $gris-moyen;
+    text-align: center;
+    font-size: .75rem;
+    font-style: italic;
+}
+
+::selection {
+    background: $indigo;
+    text-shadow: none;
+    color: #fff;
+}
+
+::marker {
+    color: $indigo;
+}
+
+// Listes
+ul.contains-task-list {
+    list-style: none;
+}
+input {
+    font-family: $font-titre;
+    font-weight: 500;
+}
+
+input[type="checkbox"] {
+    margin-right: 1rem;
+}

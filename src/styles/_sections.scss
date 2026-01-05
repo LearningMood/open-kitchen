@@ -1,0 +1,16 @@
+@use 'shared' as *;
+.page-formation {
+  width: 100%;
+  min-height: 50vh;
+  
+  // Reset des marges pour les sections
+  > :first-child {
+    margin-top: 0;
+  }
+}
+
+section.chapitre {
+  @include section-spacing;
+  @include stack(12); // 1.5rem entre paragraphes
+}
+

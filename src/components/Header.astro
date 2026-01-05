@@ -1,0 +1,51 @@
+---
+const { pathname } = Astro.url;
+---
+
+<header class="header">
+  <div class="container-flex">
+    <a href="/" class="logo">
+      <img src="/logo-open-kitchen.svg" alt="Open Kitchen" class="logo-img" />
+    </a>
+    
+    <button class="burger-menu" aria-label="Menu" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <!-- <a href="/" class={pathname === "/" ? "active" : ""}>Accueil</a> -->
+      <a href="/tuktuktogo" class={pathname === "/tuktuktogo" ? "active" : ""}>TukTuk To Go</a>
+      <a href="/papapollo" class={pathname === "/papapollo" ? "active" : ""}>Papa Pollo</a>
+      <a href="/txikimiam" class={pathname === "/txikimiam" ? "active" : ""}>Txiki Miam</a>
+      <a href="#" class="btn-reserve" id="reserve-btn">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+
+<script>
+  const burger = document.getElementById('burger');
+  const nav = document.getElementById('nav');
+
+  burger?.addEventListener('click', () => {
+    burger.classList.toggle('active');
+    nav?.classList.toggle('active');
+  });
+
+  document.addEventListener('click', (e) => {
+    const target = e.target as HTMLElement;
+    if (!target.closest('.burger-menu') && !target.closest('.nav')) {
+      burger?.classList.remove('active');
+      nav?.classList.remove('active');
+    }
+  });
+
+  // Vers le booking
+  const reserveBtn = document.getElementById('reserve-btn');
+  reserveBtn?.addEventListener('click', (e) => {
+    e.preventDefault();
+    window.open('https://example.com/reservation', '_blank');
+  });
+</script>

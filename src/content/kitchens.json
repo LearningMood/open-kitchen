@@ -1,0 +1,87 @@
+{
+  "kitchens": [
+    {
+      "id": "tuktuktogo",
+      "name": "TukTuk To Go",
+      "slug": "ramens",
+      "description": "Dégustez des ramens et bouillons savoureux livrés directement chez vous ",
+      "image": "/images/tuktuktogo.jpg",
+      "color": "#E63946",
+      "menu": {
+        "entrees": [
+          "Edamame aux fleurs de sel",
+          "Gyoza maison",
+          "Salade de wakame"
+        ],
+        "plats": [
+          "Ramen traditionnel",
+          "Sushi et sashimi",
+          "Teriyaki de saumon"
+        ],
+        "desserts": [
+          "Mochi glacé",
+          "Dorayaki"
+        ]
+      },
+      "hours": "Mar-Sam: 18h-22h",
+      "capacity": "25 couverts"
+    },
+    {
+      "id": "papapollo",
+      "name": "Papo Pollo",
+      "slug": "poulet",
+      "description": "Dégustez du poulet rôti et à la broche",
+      "image": "/images/papa-pollo.jpg",
+      "color": "#2A9D8F",
+      "menu": {
+        "entrees": [
+          "Bruschetta al pomodoro",
+          "Carpaccio de bœuf",
+          "Burrata et tomates confites"
+        ],
+        "plats": [
+          "Pasta alla carbonara",
+          "Risotto aux champignons",
+          "Osso buco à la milanaise"
+        ],
+        "desserts": [
+          "Tiramisu maison",
+          "Panna cotta",
+          "Cannoli siciliens"
+        ]
+      },
+      "hours": "Mer-Dim: 12h-14h & 19h-22h",
+      "capacity": "30 couverts"
+    },
+    {
+      "id": "txikimiam",
+      "name": "Txiki Miam",
+      "slug": "txiki",
+      "description": "Street food basque en livraison à Hendaye",
+      "image": "/images/txiki-miam.jpg",
+      "color": "#F4A261",
+      "menu": {
+        "entrees": [
+          "Guacamole et chips",
+          "Quesadillas au fromage",
+          "Ceviche de poisson"
+        ],
+        "plats": [
+          "Tacos al pastor",
+          "Enchiladas verdes",
+          "Fajitas mixtes"
+        ],
+        "desserts": [
+          "Churros au chocolat",
+          "Flan mexicain"
+        ]
+      },
+      "hours": "Jeu-Sam: 19h-23h",
+      "capacity": "35 couverts"
+    }
+  ],
+  "booking": {
+    "url": "https://example.com/reservation",
+    "phone": "+33 1 23 45 67 89"
+  }
+}

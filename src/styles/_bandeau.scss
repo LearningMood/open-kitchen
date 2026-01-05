@@ -1,0 +1,54 @@
+@use 'shared' as *;
+
+.bandeau {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin-block: space(8);
+  
+  // Overlay si image de fond
+  &[style*="background-image"]::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+// Ajout
+  .bandeau--overlay::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, var(--overlay-opacity, 0.3));
+    z-index: 0;
+  }
+  
+  &__content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: space(8);
+    max-width: 60ch;
+    font-family: $font-titre;
+    
+    > * {
+      margin-block: space(2);
+    }
+  }
+}
+
+// ✅ Effet parallaxe avec background-attachment: fixed
+  .bandeau--parallax {
+    background-attachment: fixed;
+    
+    // Désactiver sur mobile (problèmes de performance)
+    @media (max-width: 768px) {
+      background-attachment: scroll;
+    }
+  }

@@ -1,16 +1,57 @@
 ---
+import Layout from '../layouts/Layout.astro';	
+import Header from '@components/Header.astro';
+import KitchenCard from '@components/KitchenCard.astro';
+import kitchensData from '../content/kitchens.json';
 
+const { kitchens } = kitchensData;
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Open Kitchen - Cuisines du monde">
+  <main>
+    <Header />
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Bienvenue chez Open Kitchen</h1>
+        <p class="hero-subtitle">Découvrez nos trois cuisines du monde, préparées avec passion</p>
+      </div>
+    </section>
+
+    <section class="kitchens-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Nos Cuisines</h2>
+          <p>Choisissez votre voyage culinaire</p>
+        </div>
+        
+        <div class="kitchens-grid">
+          {kitchens.map((kitchen, index) => (
+            <KitchenCard 
+              name={kitchen.name}
+              description={kitchen.description}
+              image={kitchen.image}
+              slug={kitchen.slug}
+              color={kitchen.color}
+              index={index}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Prêt à réserver votre expérience ?</h2>
+          <p>Rejoignez-nous pour un moment inoubliable</p>
+          <a href={kitchensData.booking.url} target="_blank" rel="noopener noreferrer" class="cta-button">
+            Réserver une table
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>
+
+  

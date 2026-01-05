@@ -1,0 +1,51 @@
+@use 'sass:color';
+@use 'shared' as *;
+
+  .scroll-to-top {
+    position: fixed;
+    bottom: space(8);
+    right: space(8);
+    width: 48px;
+    height: 48px;
+    font-family: $font-titre;
+    background: $indigo;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: .8rem;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    
+    &:hover {
+      background: $indigo-dark;
+      transform: translateY(-4px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    }
+    
+    &:active {
+      transform: translateY(-2px);
+    }
+    
+    &.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .scroll-to-top {
+      bottom: space(6);
+      right: space(6);
+      width: 44px;
+      height: 44px;
+    }
+  }
+
+button {
+  font-family: $font-titre;
+}

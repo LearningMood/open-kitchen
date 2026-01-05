@@ -1,0 +1,24 @@
+---
+interface Props {
+  name: string;
+  description: string;
+  image: string;
+  slug: string;
+  color: string;
+  index: number;
+}
+
+const { name, description, image, slug, color, index } = Astro.props;
+---
+
+<a href={`/${slug}`} class="kitchen-card" style={`--card-color: ${color}; animation-delay: ${index * 0.15}s`}>
+  <div class="card-image">
+    <img src={image} alt={name} loading="lazy" />
+    <div class="image-overlay"></div>
+  </div>
+  <div class="card-content">
+    <h2>{name}</h2>
+    <p>{description}</p>
+    <span class="card-cta">Découvrir le menu →</span>
+  </div>
+</a>

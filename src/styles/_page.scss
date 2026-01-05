@@ -1,0 +1,20 @@
+@use 'shared' as *;
+
+.page-wrapper {
+  min-height: 100vh;
+  // background-color: var(--bg-color, #ffffff);
+  transition: background-color 0.6s ease;
+  position: relative;
+  padding: 2rem 0 6rem;
+
+  // ✨ Quand un projet est actif
+  &.project-active {
+    // Changer le fond en gris très clair
+    // background: linear-gradient(
+    //   135deg,
+    //   color-mix(in srgb, var(--bg-color, #f5f5f5) 70%, white),
+    //   color-mix(in srgb, var(--bg-color, #f5f5f5) 80%, white)
+    // );
+    
+  }
+}
