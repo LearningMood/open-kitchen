@@ -39,7 +39,7 @@ const { booking } = kitchensData;
         </div>
 
         <div class="menu-categorie">
-          <h2>Nos plats</h2>
+          <h2 class="cat-titre">Nos plats</h2>
           <ul>
             {kitchen.menu.plats.map((item) => <li>{item}</li>)}
           </ul>
@@ -58,7 +58,7 @@ const { booking } = kitchensData;
           href={booking.url}
           target="_blank"
           rel="noopener noreferrer"
-          class="reserve-button"
+          class="btn btn--reserve btn--max"
         >
           Réserver en ligne
         </a>

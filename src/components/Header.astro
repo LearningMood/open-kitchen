@@ -16,11 +16,10 @@ const { pathname } = Astro.url;
     </button>
 
     <nav class="nav" id="nav">
-      <!-- <a href="/" class={pathname === "/" ? "active" : ""}>Accueil</a> -->
       <a href="/tuktuktogo" class={pathname === "/tuktuktogo" ? "active" : ""}>TukTuk To Go</a>
       <a href="/papapollo" class={pathname === "/papapollo" ? "active" : ""}>Papa Pollo</a>
       <a href="/txikimiam" class={pathname === "/txikimiam" ? "active" : ""}>Txiki Miam</a>
-      <a href={kitchensData.booking.url} class="btn-reserve" id="reserve-btn">Réserver</a>
+      <a href={kitchensData.booking.url} class="btn btn--reserve" id="reserve-btn">Réserver</a>
     </nav>
   </div>
 </header>

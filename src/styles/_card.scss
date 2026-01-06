@@ -30,11 +30,10 @@ a.kitchen-card {
         inset: 0;
         background-size: cover;
         background-position: center;
-        transition: transform 0.6s ease;
+        transition: transform 0.3s ease;
     }
 
     img {
-
         width: 200px;
         height: auto;
         margin: 0 auto;
@@ -50,9 +49,11 @@ a.kitchen-card {
 }
 
 .card-image:hover .card-bg {
-    transform: scale(1.1);
+    transform: scale(1.04);
 }
-
+.kitchen-card:hover .card-image img {
+    transform: scale(1.06);
+}
 
 .hashtags {
     display: flex;
@@ -68,9 +69,7 @@ a.kitchen-card {
     padding: 0 space(1);
 }
 
-.kitchen-card:hover .card-image img {
-    transform: scale(1.04);
-}
+
 
 .image-overlay {
     position: absolute;
@@ -89,7 +88,7 @@ a.kitchen-card {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    gap: space(4);
+    gap: space(2);
 
     h2 {
         font-size: 2rem;
@@ -107,25 +106,7 @@ a.kitchen-card {
 }
 
 
-.kitchen-card:hover .card-cta {
-    gap: space(8);
-}
 
-
-.card-cta {
-  padding: space(2) space(4);
-  background-color: $tomato;
-  font-family: $font-sans;
-  border-radius: space(2);
-  color: #fff;
-  font-weight: 600;
-  text-align: center;
-  transition: all 0.3s ease;
-
-  &:hover {
-        background-color: $tomato-dark;
-  }
-}
 @include mq-min(md) {
 
     .card-content {
