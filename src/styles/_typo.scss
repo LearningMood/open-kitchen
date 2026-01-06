@@ -1,4 +1,7 @@
 @use 'shared' as *;
+h1, h2, h3, h4, h5, h6 {
+    font-family: $font-titre;
+}
 p, ul, ol, span, a {
     font-family: $font-texte;
     color: $noir;
@@ -12,33 +15,12 @@ p.baseline {
     color: #fff
 }
 
-figcaption {
-    font-family: $font-texte;
-    color: $gris-moyen;
-    text-align: center;
-    font-size: .75rem;
-    font-style: italic;
-}
-
 ::selection {
-    background: $indigo;
+    background: $tomato;
     text-shadow: none;
     color: #fff;
 }
 
 ::marker {
     color: $indigo;
-}
-
-// Listes
-ul.contains-task-list {
-    list-style: none;
-}
-input {
-    font-family: $font-titre;
-    font-weight: 500;
-}
-
-input[type="checkbox"] {
-    margin-right: 1rem;
 }

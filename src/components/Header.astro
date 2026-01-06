@@ -1,4 +1,5 @@
 ---
+import kitchensData from '../content/kitchens.json';
 const { pathname } = Astro.url;
 ---
 
@@ -19,7 +20,7 @@ const { pathname } = Astro.url;
       <a href="/tuktuktogo" class={pathname === "/tuktuktogo" ? "active" : ""}>TukTuk To Go</a>
       <a href="/papapollo" class={pathname === "/papapollo" ? "active" : ""}>Papa Pollo</a>
       <a href="/txikimiam" class={pathname === "/txikimiam" ? "active" : ""}>Txiki Miam</a>
-      <a href="#" class="btn-reserve" id="reserve-btn">Réserver</a>
+      <a href={kitchensData.booking.url} class="btn-reserve" id="reserve-btn">Réserver</a>
     </nav>
   </div>
 </header>
@@ -42,10 +43,4 @@ const { pathname } = Astro.url;
     }
   });
 
-  // Vers le booking
-  const reserveBtn = document.getElementById('reserve-btn');
-  reserveBtn?.addEventListener('click', (e) => {
-    e.preventDefault();
-    window.open('https://example.com/reservation', '_blank');
-  });
 </script>

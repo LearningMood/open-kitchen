@@ -1,8 +1,9 @@
 @use 'shared' as *;
 
-.grid-kitchens {
+
+.kitchens-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(360px, 1fr));
   gap: space(6);
 
   @include mq-max(md) {
@@ -10,116 +11,6 @@
     gap: space(4);
 
   }
-
-  .grid-kitchens__item {
-    border: solid;
-  };
 }
 
-.kitchen-card {
-    position: relative;
-    border-radius: 4px;
-    overflow: hidden;
-    text-decoration: none;
-    color: inherit;
-    display: block;
-    background: white;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-    opacity: 0;
-    animation: slideUp 0.6s ease forwards;
-  }
 
-  @keyframes slideUp {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  .kitchen-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
-  }
-
-  .card-image {
-    position: relative;
-    height: 280px;
-    overflow: hidden;
-  }
-
-  .card-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.6s ease;
-  }
-
-  .kitchen-card:hover .card-image img {
-    transform: scale(1.08);
-  }
-
-  .image-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to bottom, transparent 40%, rgba(0, 0, 0, 0.3));
-    pointer-events: none;
-  }
-
-  .card-content {
-    padding: 2rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-
-  .card-content h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 2rem;
-    color: var(--card-color);
-    margin: 0;
-    letter-spacing: -0.5px;
-  }
-
-  .card-content p {
-    color: var(--charcoal);
-    font-size: 1.1rem;
-    line-height: 1.8;
-    flex-grow: 1;
-  }
-
-  .card-cta {
-    color: var(--card-color);
-    font-weight: 600;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    transition: gap 0.3s ease;
-    margin-top: 0.5rem;
-  }
-
-  .kitchen-card:hover .card-cta {
-    gap: 1rem;
-  }
-
-@include mq-min(md) { 
-    .card-image {
-      height: 220px;
-    }
-
-    .card-content {
-      padding: 1.5rem;
-    }
-
-    .card-content h2 {
-      font-size: 1.6rem;
-    }
-
-    .card-content p {
-      font-size: 1rem;
-    }
-  }

@@ -1,12 +1,24 @@
 {
+  "intro": {
+    "title": "Trois cuisines selon vos envies, livrées chez vous",
+    "text": "Découvrez nos trois cuisines, préparées avec amour et livrées directement chez vous. Que vous soyez amateur de ramens japonais, de poulet rôti italien ou de street food basque, nous avons ce qu'il vous faut. Explorez nos menus variés et réservez votre repas en ligne dès aujourd'hui!"
+  },
   "kitchens": [
     {
       "id": "tuktuktogo",
       "name": "TukTuk To Go",
       "slug": "ramens",
-      "description": "Dégustez des ramens et bouillons savoureux livrés directement chez vous ",
-      "image": "/images/tuktuktogo.jpg",
-      "color": "#E63946",
+      "description": "Envie de ramens et de bouillons savoureux livrés directement chez vous ?",
+      "hashtags": [
+        "ramen",
+        "japonais",
+        "nouilles",
+        "bouillonsParfumés"
+      ],
+      "image": "/images/square-tuktuktogo.jpg",
+      "bg-kitchen": "/images/bg-tuktuktogo.jpg",
+      "logo": "/images/logo-tuktuktogo.svg",
+      "color": "#9f9bf1",
       "menu": {
         "entrees": [
           "Edamame aux fleurs de sel",
@@ -23,16 +35,23 @@
           "Dorayaki"
         ]
       },
-      "hours": "Mar-Sam: 18h-22h",
-      "capacity": "25 couverts"
+      "hours": "Mar-Sam: 18h-22h"
     },
     {
       "id": "papapollo",
       "name": "Papo Pollo",
       "slug": "poulet",
       "description": "Dégustez du poulet rôti et à la broche",
-      "image": "/images/papa-pollo.jpg",
-      "color": "#2A9D8F",
+      "hashtags": [
+        "poulet",
+        "producteurLocal",
+        "rôti",
+        "broche"
+      ],
+      "image": "/images/square-papa-pollo.jpg",
+      "bg-kitchen": "/images/bg-papa-pollo.jpg",
+      "logo": "/images/logo-papa-pollo.svg",
+      "color": "#a63002",
       "menu": {
         "entrees": [
           "Bruschetta al pomodoro",
@@ -50,16 +69,23 @@
           "Cannoli siciliens"
         ]
       },
-      "hours": "Mer-Dim: 12h-14h & 19h-22h",
-      "capacity": "30 couverts"
+      "hours": "Mer-Dim: 12h-14h & 19h-22h"
     },
     {
       "id": "txikimiam",
       "name": "Txiki Miam",
       "slug": "txiki",
       "description": "Street food basque en livraison à Hendaye",
-      "image": "/images/txiki-miam.jpg",
-      "color": "#F4A261",
+      "hashtags": [
+        "basque",
+        "streetfood",
+        "taloak",
+        "txikimiam"
+      ],
+      "image": "/images/square-txiki-miam.jpg",
+      "bg-kitchen": "/images/bg-txiki-miam.jpg",
+      "logo": "/images/logo-txiki-miam.svg",
+      "color": "#d21d4a",
       "menu": {
         "entrees": [
           "Guacamole et chips",
@@ -76,12 +102,11 @@
           "Flan mexicain"
         ]
       },
-      "hours": "Jeu-Sam: 19h-23h",
-      "capacity": "35 couverts"
+      "hours": "Jeu-Sam: 19h-23h"
     }
   ],
   "booking": {
-    "url": "https://example.com/reservation",
-    "phone": "+33 1 23 45 67 89"
+    "url": "https://open-kitchen/reservation",
+    "phone": "+33 5 23 45 67 89"
   }
 }

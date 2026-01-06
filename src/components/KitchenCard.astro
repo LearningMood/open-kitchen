@@ -1,24 +1,31 @@
 ---
 interface Props {
   name: string;
-  description: string;
+  description: string;  
+  hashtags: string[];
   image: string;
+  logo: string;
   slug: string;
+  id: string;
   color: string;
   index: number;
 }
 
-const { name, description, image, slug, color, index } = Astro.props;
+const { name, description, hashtags, image, logo, slug, id, color, index } = Astro.props;
 ---
 
-<a href={`/${slug}`} class="kitchen-card" style={`--card-color: ${color}; animation-delay: ${index * 0.15}s`}>
+<a href={`/${id}`} class="kitchen-card" style={`--card-color: ${color}; animation-delay: ${index * 0.15}s`}>
   <div class="card-image">
-    <img src={image} alt={name} loading="lazy" />
-    <div class="image-overlay"></div>
-  </div>
-  <div class="card-content">
-    <h2>{name}</h2>
-    <p>{description}</p>
-    <span class="card-cta">Découvrir le menu →</span>
+    <div class="card-bg" style={`background-image: url(${image})`}></div>
+
+    <div class="card-content">
+      <img src={logo} alt={name} loading="lazy" />
+      <div class="hashtags">
+      {hashtags.map((tag => (
+        <span class="hashtag">#{tag} </span>
+      )))}
+      </div>
+      <span class="card-cta">Découvrir le menu</span>
+    </div>
   </div>
 </a>

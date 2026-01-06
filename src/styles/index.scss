@@ -1,21 +1,14 @@
 // mixins et variables chargés automatiquement via astro.config.mjs
 @use 'reset';
-
 @use 'container';
-@use 'grid-row';
 @use 'grid';
-@use 'grid-images';
-@use 'home';
-// @use 'pages';
+@use 'intro';
 @use 'header';
-@use 'typo-headings';
+@use 'card';
 @use 'typo';
-@use 'sections';
 @use 'page';
-@use 'bandeau';
+@use 'kitchen';
 @use 'liens';
-@use 'carousel';
 @use 'lightbox';
 @use 'footer';
-@use 'button';
-@use 'tarte';
+// @use 'tarte';

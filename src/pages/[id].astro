@@ -1,0 +1,73 @@
+---
+import Layout from "@layouts/Layout.astro";
+import kitchensData from "@content/kitchens.json";
+
+export function getStaticPaths() {
+  return kitchensData.kitchens.map((kitchen) => ({
+    params: { id: kitchen.id },
+    props: { kitchen },
+  }));
+}
+
+const { kitchen } = Astro.props;
+const { booking } = kitchensData;
+---
+
+<Layout title={`${kitchen.name} - Open Kitchen`}>
+  <main
+    class="bg-kitchen"
+    style={`background-image: url(${kitchen.image}); background-size: cover; background-position: center;`}
+  >
+    <div class="bg-menu" style={`--kitchen-color: ${kitchen.color}`}>
+      <section class="kitchen-header">
+        <h1>
+          <img src={kitchen.logo} alt={kitchen.name} class="kitchen-logo" />
+        </h1>
+        <div class="kitchen-header-info">
+          <p class="kitchen-description">{kitchen.description}</p>
+          <p class="kitchen-horaires">{kitchen.hours}</p>
+        </div>
+      </section>
+
+      <section class="menu-content">
+        <h3 class="titre-au-menu">Au menu</h3>
+        <div class="menu-categorie">
+          <h2>Nos entrées</h2>
+          <ul>
+            {kitchen.menu.entrees.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+
+        <div class="menu-categorie">
+          <h2>Nos plats</h2>
+          <ul>
+            {kitchen.menu.plats.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+
+        <div class="menu-categorie">
+          <h2>Nos desserts</h2>
+          <ul>
+            {kitchen.menu.desserts.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      </section>
+
+      <div class="cta-container">
+        <a
+          href={booking.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="reserve-button"
+        >
+          Réserver en ligne
+        </a>
+        <p class="phone-info">Ou appelez-nous : {booking.phone}</p>
+      </div>
+    </div>
+    <nav class="back-section">
+        <a href="/" class="back-link">Retour aux cuisines</a>
+    </nav>
+  </main>
+
+</Layout>

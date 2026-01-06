@@ -1,27 +1,21 @@
 ---
 import '@/styles/index.scss';
-// import HeaderGlobal from '@/components/HeaderGlobal.astro';
+import Header from '@components/Header.astro';
 
-
-export interface Props {
-  title: string;
-  description?: string;
-}
-
-const { title, description = "Portfolio Tatziki" } = Astro.props;
 ---
 <!DOCTYPE html>
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <meta name="description" content={description} />
-    <title>{title} | Tatziki</title>
-    <link rel="icon" type="image/x-icon" href="/favicon-tatziki.svg">
+    <meta name="description" content="Open -kitchen à Hendaye livraison de cuisines gourmandes" />
+    <title>Open Kitchen : bienvenue !</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.png">
     <slot name="head" />
 
   </head>
   <body>
+    <Header />
     <slot />
   </body>
 </html>

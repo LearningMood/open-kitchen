@@ -1,53 +1,38 @@
 ---
-import Layout from '../layouts/Layout.astro';	
-import Header from '@components/Header.astro';
+import Layout from '@layouts/Layout.astro';	
 import KitchenCard from '@components/KitchenCard.astro';
-import kitchensData from '../content/kitchens.json';
+import kitchensData from '@content/kitchens.json';
 
-const { kitchens } = kitchensData;
+const { kitchens, intro, booking } = kitchensData;
 ---
 
 <Layout title="Open Kitchen - Cuisines du monde">
   <main>
-    <Header />
-
-    <section class="hero">
-      <div class="hero-content">
-        <h1>Bienvenue chez Open Kitchen</h1>
-        <p class="hero-subtitle">Découvrez nos trois cuisines du monde, préparées avec passion</p>
+    <section class="intro">
+      <div class="intro__content">
+        <h1>{intro.title}</h1>
+        <p>{intro.text}</p>
+        <a href={booking.url} class="btn-reserve" id="reserve-btn">Je réserve en ligne</a>
       </div>
     </section>
 
     <section class="kitchens-section">
       <div class="container">
-        <div class="section-header">
-          <h2>Nos Cuisines</h2>
-          <p>Choisissez votre voyage culinaire</p>
-        </div>
         
         <div class="kitchens-grid">
           {kitchens.map((kitchen, index) => (
-            <KitchenCard 
+            <KitchenCard
               name={kitchen.name}
               description={kitchen.description}
+              hashtags={kitchen.hashtags}
               image={kitchen.image}
+              logo={kitchen.logo}
               slug={kitchen.slug}
+              id={kitchen.id}
               color={kitchen.color}
               index={index}
             />
           ))}
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-section">
-      <div class="container">
-        <div class="cta-content">
-          <h2>Prêt à réserver votre expérience ?</h2>
-          <p>Rejoignez-nous pour un moment inoubliable</p>
-          <a href={kitchensData.booking.url} target="_blank" rel="noopener noreferrer" class="cta-button">
-            Réserver une table
-          </a>
         </div>
       </div>
     </section>

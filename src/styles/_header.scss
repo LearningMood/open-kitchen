@@ -24,7 +24,7 @@ header {
   }
 
   .logo:hover {
-    color: #e63946;
+    color: $tomato;
   }
 
   .logo svg {
@@ -127,7 +127,7 @@ header {
 
   .nav a:not(.btn-reserve):hover,
   .nav a.active {
-    color: #e63946;
+    color: $tomato;
   }
 
   .nav a.active::after {
@@ -137,11 +137,11 @@ header {
     left: 0;
     right: 0;
     height: 2px;
-    background: #e63946;
+    background: $tomato-dark;
   }
 
   .btn-reserve {
-    background: #e63946;
+    background: $tomato;
     color: white !important;
     padding: 0.75rem 1.5rem;
     border-radius: 8px;
@@ -150,7 +150,7 @@ header {
   }
 
   .btn-reserve:hover {
-    background: #d62839;
+    background: $tomato-dark;
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
   }

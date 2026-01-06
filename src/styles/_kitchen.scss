@@ -1,0 +1,177 @@
+@use 'shared' as *;
+
+.bg-kitchen {
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: space(8);
+}
+
+div.bg-menu {
+    width: 90%;
+    margin: 0 auto;
+    background: #f9f9f9;
+    padding: space(4) space(8) space(16);
+    box-shadow: 10px 10px 50px rgba(20, 22, 28, 0.1294117647);
+    border-radius: space(4);
+
+    @include mq-min(md) {
+        width: 900px;
+    }
+}
+
+section.kitchen-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: space(4);
+    margin-bottom: space(8);
+    text-align: center;
+
+
+    @include mq-min(md) {
+        text-align: left;
+        flex-direction: row;
+        gap: space(8);
+        padding: space(6) 0 0;
+        margin-bottom: 0;
+    }
+
+    .kitchen-logo {
+        width: 160px;
+        margin: 0 auto;
+
+        @include mq-min(md) {
+            width: 250px;
+        }
+    }
+
+    .kitchen-description {
+        font-size: 1.2rem;
+        line-height: 1.2;
+
+        @include mq-min(md) {
+            font-size: 1.5rem;
+        }
+    }
+}
+
+.titre-au-menu {
+    color: #fff;
+    display: inline-block;
+    padding: 0 space(2);
+    transform: rotate(-2deg);
+    background: var(--kitchen-color);
+    border-radius: 2px;
+
+    @include mq-min(md) {
+        margin-bottom: space(4);;
+    }
+}
+
+section.menu-content {
+    text-align: center;
+
+    .menu-categorie {
+        padding: space(4);
+
+        h2 {
+            font-size: 2rem;
+            color: $open-kitchen-dark;
+            margin-bottom: space(4);;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0
+        }
+
+        li {
+            font-size: 1.1rem;
+            padding: 0;
+            margin-bottom: space(2);
+            transition: padding-left 0.3s ease;
+        }
+
+        li:hover {
+            padding-left: space(2);
+            color: var(--kitchen-color);
+        }
+
+        &::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 2px;
+            background: var(--kitchen-color);
+            margin: 3rem auto 0;
+
+            @include mq-min(md) {
+                margin: 2rem auto;
+            }
+        }
+    }
+}
+
+.cta-container {
+    text-align: center;
+}
+
+.reserve-button {
+    display: inline-block;
+    background: $tomato;
+    color: white;
+    padding: 1.25rem 3rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: space(4);
+    transition: all 0.3s ease;
+}
+
+.reserve-button:hover {
+    background-color: $tomato-dark;
+}
+
+.phone-info {
+    margin-top: 1.5rem;
+    font-size: 1.1rem;
+    color: var(--charcoal);
+}
+
+.back-section {
+    margin-top: space(12);
+    padding: space(8);
+    background: $open-kitchen-dark;
+    color: #fff;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--charcoal);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.back-link:hover {
+    color: var(--kitchen-color);
+    gap: 1rem;
+}
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

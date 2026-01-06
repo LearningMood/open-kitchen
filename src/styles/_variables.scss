@@ -1,12 +1,12 @@
 @use "sass:map";
-@import url("https://use.typekit.net/yzs3igk.css");
+@import url("https://use.typekit.net/dsg6vtf.css");
 
 // ============================================
 // VARIABLES - Containers
 // ============================================
 $containers: (
   mini: 640px,
-  default: 1024px,
+  default: 1180px,
   maxi: 1280px,
   full: 100%
 );
@@ -18,9 +18,8 @@ $container-padding: 1rem;
 
 // _typography-variables.scss
 $font-family-base: system-ui, -apple-system, sans-serif;
-$font-slab: 'museo-slab', serif;
-$font-sans: 'poppins', sans-serif;
-$font-narrow: 'pt-sans-narrow', sans-serif;
+$font-slab: 'itc-american-typewriter', serif;
+$font-sans: 'articulat-heavy-cf', sans-serif;
 $font-texte: $font-slab;
 $font-titre: $font-sans;
 
